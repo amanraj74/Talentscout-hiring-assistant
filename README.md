@@ -802,12 +802,11 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 👤 Author
 
-**Aman Raj**
+**Aman Jaiswal**
 
 - 🌐 GitHub: [@amanraj74](https://github.com/amanraj74)
-- 💼 LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
-- 📧 Email: amanraj@example.com
-- 🌍 Portfolio: [Your Website](https://yourwebsite.com)
+- 💼 LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/aman-jaiswal-05b962212/)
+- 📧 Email: aerraj50@gmail.com
 
 ---
 
@@ -827,7 +826,7 @@ Special thanks to:
 
 ### Need Help?
 
-- 📧 **Email**: amanraj@example.com
+- 📧 **Email**: aerraj50@gmail.com
 - 🐛 **Bug Reports**: [Open an issue](https://github.com/amanraj74/Talentscout-hiring-assistant/issues)
 - 💡 **Feature Requests**: [Request a feature](https://github.com/amanraj74/Talentscout-hiring-assistant/issues)
 - 📖 **Documentation**: Check this README or the `/docs` folder
@@ -899,7 +898,7 @@ If you find this project helpful, please consider giving it a star!
 
 ---
 
-**Built with ❤️ by Aman Raj for TalentScout Recruitment**
+**Built with ❤️ by Aman Jaiswal for TalentScout Recruitment**
 
 [⬆ Back to Top](#-talentscout-hiring-assistant)
 
